@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#05070b">
+  <meta name="description" content="DAVIDOV COSMOS — проект на стыке авиации и космоса. Полёты в условиях невесомости и долгосрочная разработка воздушно-космических технологий.">
+  <title>DAVIDOV COSMOS — От невесомости к орбите</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#top" aria-label="DAVIDOV COSMOS — главная">
+      <span class="brand-mark">D<span>·</span>C</span>
+      <span class="brand-name">DAVIDOV <b>COSMOS</b></span>
+    </a>
+    <nav class="nav">
+      <a href="#vision" data-i18n="navVision">Миссия</a>
+      <a href="#programs" data-i18n="navPrograms">Программы</a>
+      <a href="#roadmap" data-i18n="navRoadmap">Путь</a>
+      <a href="#contact" data-i18n="navContact">Контакты</a>
+    </nav>
+    <button class="lang" id="langToggle" type="button" aria-label="Switch language">EN</button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-grid"></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse"></span><span data-i18n="eyebrow">НЕЗАВИСИМЫЙ АЭРОКОСМИЧЕСКИЙ ПРОЕКТ</span></p>
+        <h1 data-i18n="heroTitle">ОТ НЕВЕСОМОСТИ<br>К <em>ОРБИТЕ.</em></h1>
+        <p class="hero-sub" data-i18n="heroSub">Исследуем новые возможности полёта — от кратких моментов невесомости до технологий будущих космических систем.</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="#programs" data-i18n="explore">Изучить направление <span>↗</span></a>
+          <a class="text-link" href="#vision" data-i18n="missionLink">Наша миссия <span>↓</span></a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="planet"></div><div class="planet-glow"></div>
+        <div class="crosshair crosshair-a"></div><div class="crosshair crosshair-b"></div>
+        <div class="hero-coordinates">55°45' N<br>37°37' E</div>
+        <div class="hero-caption"><span>01 / 03</span><span data-i18n="heroCaption">ПЕРВЫЙ ШАГ — ВЫШЕ ПРИВЫЧНОГО</span></div>
+      </div>
+      <div class="scroll-note"><span></span><span data-i18n="scroll">ЛИСТАЙТЕ ВНИЗ</span></div>
+    </section>
+
+    <section class="intro section" id="vision">
+      <div class="section-index">01 — <span data-i18n="indexVision">МИССИЯ</span></div>
+      <div class="intro-content">
+        <p class="eyebrow muted" data-i18n="visionEyebrow">СМОТРЕТЬ ДАЛЬШЕ ГОРИЗОНТА</p>
+        <h2 data-i18n="visionTitle">Большие расстояния<br>начинаются с <em>первого шага.</em></h2>
+        <div class="intro-bottom">
+          <p data-i18n="visionBody">DAVIDOV COSMOS — развивающийся аэрокосмический проект. Мы формируем программу полётов в условиях кратковременной невесомости и исследуем перспективы создания воздушно-космических систем.</p>
+          <div class="principle"><span>DC / 001</span><strong data-i18n="principle">Смелость мысли.<br>Точность инженерии.</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="programs section" id="programs">
+      <div class="section-index">02 — <span data-i18n="indexPrograms">ПРОГРАММЫ</span></div>
+      <div class="section-heading">
+        <p class="eyebrow muted" data-i18n="programEyebrow">ДВА ГОРИЗОНТА</p>
+        <h2 data-i18n="programTitle">От атмосферы<br>к <em>космосу.</em></h2>
+      </div>
+      <article class="program-card current">
+        <div class="program-visual aircraft">
+          <div class="visual-label">PROJECT / 01</div>
+          <div class="plane-line">✳</div>
+          <div class="visual-bottom"><span>ATMOSPHERE</span><span>01</span></div>
+        </div>
+        <div class="program-info">
+          <div class="status"><i></i><span data-i18n="concept">КОНЦЕПЦИЯ ПРОЕКТА</span></div>
+          <h3 data-i18n="zeroGTitle">Полёты<br>в невесомости</h3>
+          <p data-i18n="zeroGBody">Планируемое направление — организация специальных полётов на самолёте Ил‑76 для создания кратковременных периодов невесомости. Формат, безопасность и операционные параметры будут определены в рамках подготовки программы.</p>
+          <div class="program-foot"><span data-i18n="zeroGMeta">ИЛ‑76 / ПЛАНИРУЕМАЯ ПРОГРАММА</span><span>↗</span></div>
+        </div>
+      </article>
+      <article class="program-card future">
+        <div class="program-visual spaceplane">
+          <div class="visual-label">VISION / 02</div>
+          <div class="space-shape"></div>
+          <div class="visual-bottom"><span>LOW EARTH ORBIT</span><span>02</span></div>
+        </div>
+        <div class="program-info">
+          <div class="status future-status"><i></i><span data-i18n="longterm">ДОЛГОСРОЧНОЕ ВИДЕНИЕ</span></div>
+          <h3 data-i18n="spaceplaneTitle">Воздушно-космические<br>системы</h3>
+          <p data-i18n="spaceplaneBody">Долгосрочная цель проекта — исследование и разработка концепции космоплана, способного участвовать в выводе полезной нагрузки на орбиту. Это перспективное направление, требующее отдельной инженерной, научной и инвестиционной программы.</p>
+          <div class="program-foot"><span data-i18n="spaceplaneMeta">R&D / ДОЛГОСРОЧНАЯ ЦЕЛЬ</span><span>↗</span></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="quote-band">
+      <div class="quote-symbol">“</div>
+      <p data-i18n="quote">Будущее не ждут.<br><em>Его проектируют.</em></p>
+      <span>DAVIDOV COSMOS — EST. 2026</span>
+    </section>
+
+    <section class="roadmap section" id="roadmap">
+      <div class="section-index">03 — <span data-i18n="indexRoadmap">ПУТЬ</span></div>
+      <div class="roadmap-main">
+        <p class="eyebrow muted" data-i18n="roadEyebrow">ПОЭТАПНОЕ РАЗВИТИЕ</p>
+        <h2 data-i18n="roadTitle">Амбиция требует<br><em>последовательности.</em></h2>
+        <div class="timeline">
+          <div class="timeline-item"><span class="timeline-no">01</span><div><h3 data-i18n="step1Title">Формирование программы</h3><p data-i18n="step1Body">Проработка концепции полётов в невесомости, партнёрств, требований к безопасности и операционной модели.</p></div><span class="timeline-tag" data-i18n="step1Tag">ТЕКУЩИЙ ЭТАП</span></div>
+          <div class="timeline-item"><span class="timeline-no">02</span><div><h3 data-i18n="step2Title">Подготовка и реализация</h3><p data-i18n="step2Body">Техническая и организационная подготовка программы после необходимых согласований и проверок.</p></div><span class="timeline-tag" data-i18n="step2Tag">ПЛАН</span></div>
+          <div class="timeline-item"><span class="timeline-no">03</span><div><h3 data-i18n="step3Title">Исследование космоплана</h3><p data-i18n="step3Body">Оценка технологий, архитектуры и реализуемости будущей системы для орбитальных миссий.</p></div><span class="timeline-tag" data-i18n="step3Tag">ДОЛГОСРОЧНО</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="contact-inner">
+        <p class="eyebrow">DAVIDOV COSMOS / CONTACT</p>
+        <h2 data-i18n="contactTitle">Давайте создавать<br><em>будущее полёта.</em></h2>
+        <p data-i18n="contactBody">Открыты к диалогу с партнёрами, инженерами, исследователями и будущими участниками проекта.</p>
+        <a class="button button-light" href="mailto:david-82@mail.ru"> <span data-i18n="contactButton">Связаться с командой</span> <span>↗</span></a>
+        <small data-i18n="emailNote">Напишите нам: david-82@mail.ru</small>
+      </div>
+      <div class="contact-orbit"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand" href="#top"><span class="brand-mark">D<span>·</span>C</span><span class="brand-name">DAVIDOV <b>COSMOS</b></span></a>
+    <span class="copyright">© 2026 DAVIDOV COSMOS</span>
+    <a href="#top" class="back-top" data-i18n="backTop">НАВЕРХ ↑</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
